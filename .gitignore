@@ -1,0 +1,19 @@
+# Local and OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.log
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Local prompt scratch files
+prompt*.txt
+personal-contenxt.md
+
+# Agent handoffs personal data
+agent-handoffs/import-bill-transactions/
